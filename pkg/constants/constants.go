@@ -1,9 +1,6 @@
 package constants
 
 const (
-	// ConfigMap is the default name for the operator configuration ConfigMap
-	ConfigMap = "trustyai-service-operator-config"
-
 	// AuthAnnotationKey is the annotation key used to enable authentication
 	AuthAnnotationKey = "security.opendatahub.io/enable-auth"
 

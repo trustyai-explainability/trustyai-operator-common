@@ -55,7 +55,8 @@ import (
 )
 
 // Use common constants
-configMapName := constants.ConfigMap
+authKey := constants.AuthAnnotationKey
+caBundleKey := constants.DefaultCABundleKey
 ```
 
 ## Package Structure
@@ -86,10 +87,6 @@ trustyai-operator-common/
         ├── status.go
         └── utils.go
 ```
-
-## API Stability
-
-This module follows semantic versioning. Breaking changes will only be introduced in major version updates.
 
 ## Contributing
 
